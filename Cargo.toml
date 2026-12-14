@@ -51,7 +51,7 @@ serde_yaml = "0.9.34"
 strum = { version = "0.28.0", features = ["derive"] }
 syn = "3.0.3"
 tokio = { version = "1.52.3", features = ["full"] }
-typed-builder = "0.23.2"
+typed-builder = "0.24.0"
 
 [dev-dependencies]
 env_logger = "0.11.10"
